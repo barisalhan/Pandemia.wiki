@@ -11,7 +11,7 @@ You are ready to continue the next part.
 # Getting the GitHub Connection
 * Download and install [GitHub Desktop](https://desktop.github.com/).
 * By using this application, clone this repository into your local folder.
-* Open the Unity3D and then open the project.
+* Open the Unity3D and then open the project that you have just cloned.
 * Go to Edit -> Project Settings -> Editor.
 * Then, from the "Version Control" drop down, choose "Visible Meta Files". 
 * Finally, from the “Asset Serialization” drop down, choose “Force Text”.
