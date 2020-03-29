@@ -27,7 +27,7 @@ You are ready to continue the next part.
 * Here, logout and login with your JetBrain accounts, and you will be able to see your license.
 * Make sure that your ReSharper extension is activated.
 
-# Starting to work
+# Starting to Work
 
 * In the Unity, select Assets -> Open C# Project. 
 * Then, in the opening folder double click to .sln file and you are ready to code!
