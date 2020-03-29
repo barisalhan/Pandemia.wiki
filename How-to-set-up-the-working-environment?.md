@@ -18,7 +18,7 @@ You are ready to continue the next part.
 
  It is important that these are done. **If you do not do this, your GitHub commits and pulls will NOT work.**
 
-# Setting the Tools for Code Standard
+# Setting Tools for the Code Standard
 * **ReSharper** is an extension of Visual Studio which does analysis of code quality and helps us having a code standard. If you have "GitHub Student Package", it is free to download. Else, you can get free student license by having a "JetBrains" account.
 * Download ReSharper from [here.](https://www.jetbrains.com/resharper/)
 * Install all packages except C++ developer kit.
