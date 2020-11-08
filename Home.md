@@ -1,1 +1,1 @@
-Welcome to the ManageThePandemic wiki!
+Welcome to the wiki page of the Pandemia!
